@@ -47,7 +47,18 @@ Analysis of estimated revenue, transportation costs, operating profit and profit
 
 This project uses a synthetic dataset created for educational and portfolio purposes.
 
-Revenue is estimated using an assumed billing rate per kilometer. Profitability indicators represent a simplified business simulation and not actual financial statements.
+### Revenue Model
+Estimated revenue is calculated based on actual kilometers traveled and an assumed billing rate per kilometer.
+
+### Profitability Model
+Estimated operating profit is calculated as estimated revenue minus transportation costs.
+
+These indicators represent a simplified business simulation and do not constitute actual financial statements.
+
+### Limitations
+- Revenue is based on an illustrative billing assumption.
+- The model does not include a detailed breakdown of fixed and variable costs.
+- The dataset does not represent real company operations.
 
 ## Project Deliverables
 
