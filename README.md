@@ -46,6 +46,7 @@ Analysis of estimated revenue, transportation costs, operating profit and profit
 ## Data & Methodology
 
 This project uses a synthetic dataset created for educational and portfolio purposes.
+This project uses a synthetic dataset representing six months of logistics operations (January–June 2026), including 600 trips and 12 vehicles.
 
 ### Revenue Model
 Estimated revenue is calculated based on actual kilometers traveled and an assumed billing rate per kilometer.
