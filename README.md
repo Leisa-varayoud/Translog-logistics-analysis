@@ -24,12 +24,17 @@ The project transforms operational data into actionable insights to support data
 ### 1. Transportation Costs & Efficiency
 Analysis of operating costs, cost per kilometer, planned vs. actual kilometers, excess kilometers and monthly cost trends.
 
+![Transportation Costs & Efficiency](screenshots/dashboard-costs-efficiency.png)
+
 ### 2. Fleet Performance & Utilization
 Analysis of total trips, fleet utilization, idle capacity, completed deliveries and on-time delivery performance.
+
+![Fleet Performance & Utilization](screenshots/dashboard-fleet-performance.png)
 
 ### 3. Vehicle Profitability
 Analysis of estimated revenue, transportation costs, operating profit and profitability margins by vehicle.
 
+![Vehicle Profitability](screenshots/dashboard-vehicle-profitability.png)
 ## Tools & Technologies
 
 - Power BI
