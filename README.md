@@ -1,5 +1,3 @@
-# Translog-logistics-analysis
-Logistics Performance &amp; Fleet Profitability Analysis using Power BI
 # TransLog Argentina | Logistics Performance & Fleet Profitability
 
 ## Project Overview
